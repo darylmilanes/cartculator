@@ -1,4 +1,6 @@
 # Changelog
+## v1.4
+- Checkout, completed shopping history, date and store filters, historical PNG receipts and spending totals.
 ## v1.3
 - Discount calculator, promotional unit price comparison, affordability calculator and local price memory.
 ## v1.2
