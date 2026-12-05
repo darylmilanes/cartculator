@@ -1,4 +1,6 @@
 # Changelog
+## v1.3
+- Discount calculator, promotional unit price comparison, affordability calculator and local price memory.
 ## v1.2
 - Multiple named carts, individual budgets, reusable shopping lists, checklist and add-to-cart from list.
 - Local migration and offline cache update.
