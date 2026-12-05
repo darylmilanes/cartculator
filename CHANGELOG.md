@@ -1,4 +1,7 @@
 # Changelog
+## v1.6
+- Local JSON backup, validated restoration, storage summary and cross-device manual transfer.
+- Firebase synchronization deferred pending project configuration.
 ## v1.5
 - Spending insights dashboard with reporting periods, monthly trends, category/store breakdowns, budget performance and product frequency.
 ## v1.4
