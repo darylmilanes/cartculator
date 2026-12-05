@@ -1,4 +1,6 @@
 # Changelog
+## v1.7
+- Final cart-first layout, accessible sidebar navigation, install and refresh actions, mobile spacing and budget warning refinements.
 ## v1.6
 - Local JSON backup, validated restoration, storage summary and cross-device manual transfer.
 - Firebase synchronization deferred pending project configuration.
