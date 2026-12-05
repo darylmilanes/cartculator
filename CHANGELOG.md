@@ -1,4 +1,6 @@
 # Changelog
+## v1.5
+- Spending insights dashboard with reporting periods, monthly trends, category/store breakdowns, budget performance and product frequency.
 ## v1.4
 - Checkout, completed shopping history, date and store filters, historical PNG receipts and spending totals.
 ## v1.3
