@@ -1,2 +1,2 @@
-# Cartculator v1.0
-Local-first shopping calculator. Serve using GitHub Pages. No dependencies or accounts. PWA caching and installation planned for v1.1.
+# Cartculator v1.1
+Local-first shopping calculator and installable PWA. First online visit required for offline caching. Refresh checks for app updates without clearing cart storage. No accounts or paid APIs.
