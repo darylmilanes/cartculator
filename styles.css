@@ -11,3 +11,6 @@ input,select,textarea{font-size:16px}main{padding-left:max(16px,env(safe-area-in
 
 /* v1.9 compact tools */
 .tool-panel{background:white;border-radius:12px;margin:12px 0;padding:0 14px}.tool-panel>summary{font-weight:700;font-size:16px;min-height:44px;box-sizing:border-box;padding:14px 0}.tool-panel>section{margin:0;padding:0 0 14px;box-shadow:none;border:0;background:transparent}.tool-panel input,.tool-panel select{font-size:16px}#promoRows .deal-result{white-space:normal;overflow-wrap:anywhere}
+
+/* v2.0 deals */
+#bulkResult,#onlineResult,#onlineImpact{white-space:normal;overflow-wrap:anywhere}#bulkDeals input,#onlineDeals input,#onlineDeals select{font-size:16px}
