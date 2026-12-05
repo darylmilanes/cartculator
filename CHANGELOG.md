@@ -1,4 +1,7 @@
 # Changelog
+## v1.2
+- Multiple named carts, individual budgets, reusable shopping lists, checklist and add-to-cart from list.
+- Local migration and offline cache update.
 ## v1.1
 - Installable PWA, offline app shell, welcome and installation help, manual update control, mobile safe areas and 16px inputs.
 ## v1.0
